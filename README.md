@@ -9,7 +9,7 @@ This repository is intended for research and experimental on artificial intellig
 
 > [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21305054.svg)](https://doi.org/10.5281/zenodo.21305054)
 
-Collaborators and Copyright Holder
+Collaborators and Copyright Holder:
 1. Irfan Said
 2. Amin Siddiq Summi
 3. Almutahir
